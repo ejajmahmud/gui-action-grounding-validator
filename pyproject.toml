@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gui-action-grounding-validator"
+version = "0.1.0"
+description = "Validates predicted desktop and browser click, double-click, and drag coordinates against bounding-box hit targets, DPI scale factors, and screen safe-zone boundaries"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+gui-action-grounding-validator = "gui_action_grounding_validator.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gui_action_grounding_validator*"]
